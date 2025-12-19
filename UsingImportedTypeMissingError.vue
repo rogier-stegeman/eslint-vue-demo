@@ -6,9 +6,6 @@
 </template>
 
 <script setup lang="ts">
-interface Props {
-  title: string;
-  message: string;
-}
-const props = defineProps < Props > ();
+import type { Props } from './UsingTypeCorrectError.vue';
+const props = defineProps<Props>();
 </script>
