@@ -17,9 +17,9 @@ npm run lint
 ## Files
 
 - `NoTypeNoError.vue` - ✅ Passes the rule (uses destructuring with defineProps, plain JavaScript)
-- `NoTypeCorrectError.vue` - ❌ Violates the rule (doesn't use destructuring, plain JavaScript)
-- `UsingTypeCorrectError.vue` - ❌ Violates the rule (doesn't use destructuring, TypeScript with inline interface)
-- `UsingImportedTypeMissingError.vue` - ❌ Violates the rule (doesn't use destructuring, TypeScript with imported type)
+- `NoTypeCorrectError.vue` - ✅ Reports violating the rule (doesn't use destructuring, plain JavaScript)
+- `UsingTypeCorrectError.vue` - ✅ Reports violating the rule (doesn't use destructuring, TypeScript with inline interface)
+- `UsingImportedTypeMissingError.vue` - ❌ Doesn't report violating the rule (doesn't use destructuring, TypeScript with imported type)
 
 ## Rule
 
